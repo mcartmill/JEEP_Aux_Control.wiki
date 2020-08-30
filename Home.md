@@ -50,6 +50,8 @@ PCB files made in Eagle CAD. Include ready to print files for https://jlcpcb.com
 
 Power Circuit PCB - power reg 5v_2019-04-10.zip
 
+Control PCB JEEP_Aux_Control_PCB.brd and JEEP_Aux_Control_PCB.sch
+
 **BOM**
 
 BOM along with sources for parts
