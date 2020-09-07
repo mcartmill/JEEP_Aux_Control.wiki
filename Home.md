@@ -56,8 +56,6 @@ Control PCB JEEP_Aux_Control_PCB.brd and JEEP_Aux_Control_PCB.sch
 **BOM**
 
 BOM along with sources for parts
-
-BOM along with sources for parts
  
 Control Board BOM
 https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=32fda13301
