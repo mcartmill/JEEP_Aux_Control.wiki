@@ -49,7 +49,7 @@ While pin0 is low then pin1==LOW
 
 PCB files made in Eagle CAD. Include ready to print files for https://jlcpcb.com/
 
-Power Circuit PCB - power reg 5v_2019-04-10.zip
+Power Circuit PCB - 
 
 Control PCB JEEP_Aux_Control_PCB.brd and JEEP_Aux_Control_PCB.sch
 
@@ -59,6 +59,9 @@ BOM along with sources for parts
  
 _Control Board BOM_
 https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=32fda13301
+
+_PowerBoard BOM_
+https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=7aa37e28ff
  
 _Touchscreen_
 https://www.amazon.com/Nextion-NX4024T032-Display-Arduino-Raspberry/dp/B07QYRB38T/ref=sr_1_5?dchild=1&keywords=nextion+display&qid=1599437750&sr=8-5
